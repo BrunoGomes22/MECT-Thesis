@@ -1,0 +1,110 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="runs-flow" name="Runs of a configuration">
+    <mxGraphModel dx="900" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="700" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Nodes -->
+        <mxCell id="start" value="Configuration A, B or C" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="160" y="20" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pair" value="Start pair &lt;i&gt;k&lt;/i&gt; (&lt;i&gt;k&lt;/i&gt; = 1, …, 5)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="160" y="90" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="base" value="Baseline run: the xApp is started without --enable_control and sends no caps" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="140" y="160" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="scen" value="Next traffic scenario" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="160" y="250" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="traffic" value="iperf3 sends DL UDP traffic to the UEs for 60 s, while the xApp logs the KPM reports and its decisions" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="130" y="320" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pause" value="Pause of about 10 s with all UEs idle" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="160" y="420" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="more_scen" value="More scenarios?" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="490" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="was_base" value="Was this the baseline run?" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="170" y="600" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl" value="Control run: the xApp is started with --enable_control and sends the caps to the DU" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="420" y="620" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="more_pairs" value="More pairs?" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="730" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="Compare the two runs of each pair over seconds 5 to 58 of every scenario" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="140" y="840" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Edges: main flow -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="pair">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="pair" target="base">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="base" target="scen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="scen" target="traffic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="traffic" target="pause">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="pause" target="more_scen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- More scenarios? yes: back to the next scenario -->
+        <mxCell id="e7" value="yes" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="more_scen" target="scen">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="530" />
+              <mxPoint x="110" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- More scenarios? no -->
+        <mxCell id="e8" value="no" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="more_scen" target="was_base">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Was this the baseline run? yes: control run -->
+        <mxCell id="e9" value="yes" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="was_base" target="ctrl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Control run back to the first scenario -->
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ctrl" target="scen">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- Was this the baseline run? no -->
+        <mxCell id="e11" value="no" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="was_base" target="more_pairs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- More pairs? yes: next pair -->
+        <mxCell id="e12" value="yes" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="more_pairs" target="pair">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="770" />
+              <mxPoint x="70" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- More pairs? no -->
+        <mxCell id="e13" value="no" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=11;" edge="1" parent="1" source="more_pairs" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

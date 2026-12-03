@@ -1,0 +1,58 @@
+% Needs \usepackage{tikz,enumitem} and \usetikzlibrary{positioning,arrows.meta,fit}
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+      font=\footnotesize,
+      root/.style={draw, rounded corners=2pt, fill=black!8, align=center,
+                   text width=13.6cm, inner sep=4pt},
+      hdr/.style={draw, rounded corners=2pt, fill=black!8, align=center,
+                  text width=4.2cm, minimum height=1.35cm, inner sep=3pt, anchor=north,
+                  font=\footnotesize\bfseries,
+                  execute at begin node={\hyphenpenalty=10000}},
+      col/.style={draw, rounded corners=2pt, inner sep=4pt, anchor=north},
+      focus/.style={col, very thick, fill=black!4},
+      arr/.style={-{Stealth[length=2mm]}, thick},
+          ]
+    \node[root] (root) at (4.7,0) {\textbf{Technology trends for \acs{imt}-2030}\\ \acs{itu-r} M.2160, detailed in \acs{itu-r} M.2516};
+
+    \node[hdr] (h1) at (0,-1.1)   {Emerging technology trends and enablers};
+    \node[hdr] (h2) at (4.7,-1.1) {Technologies to enhance the radio interface};
+    \node[hdr, very thick] (h3) at (9.4,-1.1) {Technology enablers to enhance the radio network};
+
+    \draw[arr] (root.south -| h1.north) -- (h1.north);
+    \draw[arr] (root.south -| h2.north) -- (h2.north);
+    \draw[arr] (root.south -| h3.north) -- (h3.north);
+
+    \node[col] (c1) at (0,-2.65) {\parbox[t][6.2cm][t]{4.2cm}{\raggedright%
+      \begin{itemize}[leftmargin=*, nosep, topsep=0pt]
+        \item \acs{ai}-native air interface and radio network
+        \item Integrated sensing and communication
+        \item Computing and data services at the network edge
+        \item Device-to-device communication
+        \item Larger bandwidths, carrier aggregation and spectrum sharing
+        \item Energy harvesting and backscattering
+        \item Real-time communication with extremely low latency
+      \end{itemize}}};
+    \node[col] (c2) at (4.7,-2.65) {\parbox[t][6.2cm][t]{4.2cm}{\raggedright%
+      \begin{itemize}[leftmargin=*, nosep, topsep=0pt]
+        \item New modulation, coding, waveforms and multiple access
+        \item Extreme \acs{mimo}
+        \item Self-interference cancellation for in-band full duplex
+        \item Reconfigurable intelligent surfaces, holographic radio and orbital angular momentum
+      \end{itemize}}};
+    \node[focus] (c3) at (9.4,-2.65) {\parbox[t][6.2cm][t]{4.2cm}{\raggedright%
+      \begin{itemize}[leftmargin=*, nosep, topsep=0pt]
+        \item \textbf{\acs{ran} slicing}
+        \item \textbf{Dynamic, user-centric \acs{qos} provisioning}
+        \item Simpler, plug-and-play \acs{ran} architecture with native-\acs{ai} functions
+        \item Digital twin networks
+        \item Interworking with non-terrestrial networks
+        \item Ultra-dense networks
+      \end{itemize}}};
+
+    \node[anchor=north east, font=\scriptsize\itshape, align=right] at (c3.south east)
+      {Items in bold relate directly to this thesis};
+  \end{tikzpicture}
+  \caption{The three sets of technologies expected to support \acs{imt}-2030 and examples of each. Based on~\cite{itu-m2160}.}
+  \label{fig:bg:imt2030-tech}
+\end{figure}

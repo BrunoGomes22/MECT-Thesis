@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="rlc_flow" id="rlc_flow">
+    <mxGraphModel dx="1624" dy="811" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="320" pageHeight="790" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#2a78d6;fillColor=#dbe8f6;" value="Configuration A, xApp with control disabled" vertex="1">
+          <mxGeometry height="60" width="210" x="95" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#333333;fillColor=#ffffff;" value="Start run &lt;i&gt;r&lt;/i&gt; (&lt;i&gt;r&lt;/i&gt; = 1, …, 5)" vertex="1">
+          <mxGeometry height="44" width="210" x="95" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#333333;fillColor=#ffffff;" value="Set the next phase: 5, 10, 15 or 20 Mbit/s per UE" vertex="1">
+          <mxGeometry height="74" width="210" x="95" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#333333;fillColor=#ffffff;" value="All UEs receive iperf3 UDP traffic at this rate for 60 s, while the xApp logs the KPM metrics every second" vertex="1">
+          <mxGeometry height="130" width="210" x="95" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#333333;fillColor=#efefed;" value="More phases?" vertex="1">
+          <mxGeometry height="82" width="160" x="120" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="d8" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#333333;fillColor=#efefed;" value="More runs?" vertex="1">
+          <mxGeometry height="82" width="160" x="120" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#333333;fillColor=#ffffff;" value="Discard delay samples above 6 s" vertex="1">
+          <mxGeometry height="56" width="210" x="100" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="t9" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=16;strokeColor=#2a78d6;fillColor=#dbe8f6;" value="Median delay per UE below capacity and in overload, over the five runs" vertex="1">
+          <mxGeometry height="66" width="226" x="87" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="a0" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="70" as="sourcePoint" />
+            <mxPoint x="200" y="96" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="140" as="sourcePoint" />
+            <mxPoint x="200" y="166" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="240" as="sourcePoint" />
+            <mxPoint x="200" y="266" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="396" as="sourcePoint" />
+            <mxPoint x="200" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="d6" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="584" as="sourcePoint" />
+            <mxPoint x="200" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="d8" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="694" as="sourcePoint" />
+            <mxPoint x="200" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="476" as="sourcePoint" />
+            <mxPoint x="200" y="502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n6" parent="1" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="no" vertex="1">
+          <mxGeometry height="18" width="30" x="206" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="no" vertex="1">
+          <mxGeometry height="18" width="30" x="206" y="692" as="geometry" />
+        </mxCell>
+        <mxCell id="loop1" edge="1" parent="1" source="d6" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" x="0.1697" as="geometry">
+            <Array as="points">
+              <mxPoint x="45" y="541" />
+              <mxPoint x="45" y="203" />
+            </Array>
+            <mxPoint x="120" y="463" as="sourcePoint" />
+            <mxPoint x="95" y="203" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y6" parent="1" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="yes, after a&lt;br&gt;5 s pause" vertex="1">
+          <mxGeometry height="38" width="72" x="48" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="loop2" edge="1" parent="1" source="d8" style="endArrow=classic;html=1;rounded=0;strokeColor=#333333;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" x="0.1114" as="geometry">
+            <Array as="points">
+              <mxPoint x="15" y="651" />
+              <mxPoint x="15" y="118" />
+            </Array>
+            <mxPoint x="120" y="571" as="sourcePoint" />
+            <mxPoint x="95" y="118" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y8" parent="1" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="yes" vertex="1">
+          <mxGeometry height="18" width="34" x="50" y="655" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

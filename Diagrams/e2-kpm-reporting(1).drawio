@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="O-RAN control loops" id="loops">
+    <mxGraphModel dx="1141" dy="706" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="565" pageHeight="625" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lr" edge="1" parent="1" style="endArrow=none;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;html=1;fontFamily=Helvetica;fontSize=11;strokeWidth=2;strokeColor=#000000;labelBackgroundColor=#ffffff;rounded=0;edgeStyle=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="61" as="sourcePoint" />
+            <mxPoint x="110" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ln" edge="1" parent="1" style="endArrow=none;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;html=1;fontFamily=Helvetica;fontSize=11;strokeWidth=2;strokeColor=#000000;labelBackgroundColor=#ffffff;rounded=0;edgeStyle=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="61" as="sourcePoint" />
+            <mxPoint x="430" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hr15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=13;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1;arcSize=8;align=center;fontStyle=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Near-RT RIC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46" width="150" x="35" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="hn15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=13;verticalAlign=middle;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;fontStyle=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;E2 node&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46" width="150" x="355" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="hr545" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=13;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1;arcSize=8;align=center;fontStyle=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Near-RT RIC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46" width="150" x="35" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="hn545" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=13;verticalAlign=middle;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;fontStyle=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;E2 node&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46" width="150" x="355" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=#eef3fa;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;xApp starts a subscription&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="160" x="30" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sreq_l" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;arcSize=8;align=left;text;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;RIC Subscription Request&lt;/b&gt;&lt;br&gt;(event trigger: periodic or on event,&lt;br&gt;action: report selected KPMs)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="304" x="165" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="sresp_l" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;arcSize=8;align=left;text;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;RIC Subscription Response&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="14" width="304" x="180" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=#eef3fa;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Report period expires&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="170" x="345" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="ind1_l" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;arcSize=8;align=left;text;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;RIC Indication&lt;/b&gt; (report: KPM)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="14" width="304" x="175" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="rx1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=#eef3fa;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;xApp receives KPMs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="160" x="30" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="ex" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1;arcSize=8;align=left;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;Examples of KPMs&lt;/b&gt;&lt;br&gt;• packet delay and loss&lt;br&gt;• radio resource utilisation&lt;br&gt;• UE throughput&lt;br&gt;• CQI-related measurements&lt;/font&gt;" vertex="1">
+          <mxGeometry height="92" width="210" x="205" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="dots" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=18;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;arcSize=8;align=center;text;" value="&amp;#8942;" vertex="1">
+          <mxGeometry height="40" width="20" x="436" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=#eef3fa;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Report period expires&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="170" x="345" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ind2_l" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1;arcSize=8;align=left;text;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;RIC Indication&lt;/b&gt; (report: KPM)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="14" width="304" x="190" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="rx2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;verticalAlign=middle;fillColor=#eef3fa;strokeColor=#6c8ebf;strokeWidth=1;arcSize=8;align=center;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;xApp receives KPMs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="160" x="30" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="sreq" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;html=1;fontFamily=Helvetica;fontSize=11;strokeWidth=1.5;strokeColor=#000000;labelBackgroundColor=#ffffff;rounded=0;edgeStyle=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="165" as="sourcePoint" />
+            <mxPoint x="430" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sresp" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;html=1;fontFamily=Helvetica;fontSize=11;strokeWidth=1.5;strokeColor=#000000;labelBackgroundColor=#ffffff;rounded=0;edgeStyle=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="215" as="sourcePoint" />
+            <mxPoint x="110" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ind1" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;html=1;fontFamily=Helvetica;fontSize=11;strokeWidth=1.5;strokeColor=#000000;labelBackgroundColor=#ffffff;rounded=0;edgeStyle=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="290" as="sourcePoint" />
+            <mxPoint x="110" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ind2" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;html=1;fontFamily=Helvetica;fontSize=11;strokeWidth=1.5;strokeColor=#000000;labelBackgroundColor=#ffffff;rounded=0;edgeStyle=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="495" as="sourcePoint" />
+            <mxPoint x="110" y="495" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

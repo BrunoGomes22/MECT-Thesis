@@ -1,0 +1,58 @@
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+      font=\footnotesize,
+      sc/.style={draw, rounded corners=2pt, align=left, text width=3.9cm,
+                 inner sep=4pt, minimum height=4.0cm, anchor=north,
+                 execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+      old/.style={draw, rounded corners=2pt, fill=black!8, align=center,
+                  text width=3.9cm, inner sep=3pt},
+      hdr/.style={font=\small\bfseries, rotate=90, anchor=south},
+      arr/.style={-{Stealth[length=2mm]}, thick}
+    ]
+    % IMT-2020 scenarios
+    \node[old] (embb)  at (0,0)    {IMT-2020: eMBB};
+    \node[old] (urllc) at (4.45,0)  {IMT-2020: URLLC};
+    \node[old] (mmtc)  at (8.9,0)  {IMT-2020: mMTC};
+
+    % Extended scenarios
+    \node[sc] (imm) at (0,-0.7) {%
+      \textbf{Immersive Communication}\\[2pt]
+      \emph{Needs:} high data rates, in some cases also low latency and high reliability\\[2pt]
+      \emph{Examples:} immersive XR, multi-sensory telepresence, holographic communication};
+    \node[sc] (hrllc) at (4.45,-0.7) {%
+      \textbf{Hyper Reliable and Low-Latency Communication}\\[2pt]
+      \emph{Needs:} higher reliability and lower latency than URLLC\\[2pt]
+      \emph{Examples:} industrial automation, emergency services, tele-medicine, power grid monitoring};
+    \node[sc] (mass) at (8.9,-0.7) {%
+      \textbf{Massive Communication}\\[2pt]
+      \emph{Needs:} very high connection density, low power consumption\\[2pt]
+      \emph{Examples:} smart cities, logistics, agriculture, battery-less or long-life IoT sensors};
+
+    \draw[arr] (embb)  -- (imm);
+    \draw[arr] (urllc) -- (hrllc);
+    \draw[arr] (mmtc)  -- (mass);
+
+    % New scenarios
+    \node[sc] (ubi) at (0,-5.3) {%
+      \textbf{Ubiquitous Connectivity}\\[2pt]
+      \emph{Needs:} extended coverage, interworking with other systems\\[2pt]
+      \emph{Examples:} broadband and IoT access in rural, remote and sparsely populated areas};
+    \node[sc] (aic) at (4.45,-5.3) {%
+      \textbf{AI and Communication}\\[2pt]
+      \emph{Needs:} high capacity and data rates, AI and computing functions in the network\\[2pt]
+      \emph{Examples:} assisted automated driving, offloading of computation, digital twins};
+    \node[sc] (isac) at (8.9,-5.3) {%
+      \textbf{Integrated Sensing and Communication}\\[2pt]
+      \emph{Needs:} high-precision positioning and sensing\\[2pt]
+      \emph{Examples:} assisted navigation, movement tracking, environmental monitoring};
+
+    % group labels
+    \node[draw, dashed, rounded corners, inner sep=5pt, fit=(imm)(mass)] (g1) {};
+    \node[draw, dashed, rounded corners, inner sep=5pt, fit=(ubi)(isac)] (g2) {};
+    \node[hdr] at (g1.west) {Extended from IMT-2020};
+    \node[hdr] at (g2.west) {New in IMT-2030};
+  \end{tikzpicture}
+  \caption{Usage scenarios of IMT-2030, the IMT-2020 scenarios they extend, and examples of typical applications. Based on~\cite{itu-m2160}.}
+  \label{fig:bg:imt2030-scenarios}
+\end{figure}
